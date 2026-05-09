@@ -1,0 +1,3 @@
+## 2025-02-23 - Focus States and ARIA on Icon Buttons
+**Learning:** Icon-only interactive elements (like social links in the footer and mobile menu toggles) across the standard layout components lacked `aria-label`, `aria-hidden` on inner decorative elements, and keyboard `focus-visible` styling, hindering keyboard navigation and screen reader accessibility.
+**Action:** Always apply `aria-label` to icon-only links/buttons, add `aria-hidden='true'` to internal decorative icons/spans, and use standardized `focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-luxury-gold` for keyboard focus indication.
