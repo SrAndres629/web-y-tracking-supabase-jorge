@@ -14,23 +14,23 @@
             <form id="onboarding-form" class="p-8 space-y-6">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div class="space-y-2">
-                        <label class="text-sm font-medium text-gray-400">Nombre Completo</label>
-                        <input type="text" name="name" required
-                            class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition"
+                        <label for="name" class="text-sm font-medium text-gray-400">Nombre Completo</label>
+                        <input type="text" id="name" name="name" required
+                            class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition focus-visible:ring-2 focus-visible:ring-luxury-gold"
                             placeholder="Ej. Juan Pérez">
                     </div>
                     <div class="space-y-2">
-                        <label class="text-sm font-medium text-gray-400">Email Corporativo</label>
-                        <input type="email" name="email" required
-                            class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition"
+                        <label for="email" class="text-sm font-medium text-gray-400">Email Corporativo</label>
+                        <input type="email" id="email" name="email" required
+                            class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition focus-visible:ring-2 focus-visible:ring-luxury-gold"
                             placeholder="juan@empresa.com">
                     </div>
                 </div>
 
                 <div class="space-y-2">
-                    <label class="text-sm font-medium text-gray-400">Nombre de la Empresa / Proyecto</label>
-                    <input type="text" name="company" required
-                        class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition"
+                    <label for="company" class="text-sm font-medium text-gray-400">Nombre de la Empresa / Proyecto</label>
+                    <input type="text" id="company" name="company" required
+                        class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition focus-visible:ring-2 focus-visible:ring-luxury-gold"
                         placeholder="Ej. E-commerce Alpha">
                 </div>
 
@@ -40,22 +40,22 @@
                     </h3>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div class="space-y-2">
-                            <label class="text-sm font-medium text-gray-400">Meta Pixel ID</label>
-                            <input type="text" name="pixel_id" required
-                                class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition"
+                            <label for="pixel_id" class="text-sm font-medium text-gray-400">Meta Pixel ID</label>
+                            <input type="text" id="pixel_id" name="pixel_id" required
+                                class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition focus-visible:ring-2 focus-visible:ring-luxury-gold"
                                 placeholder="1234567890">
                         </div>
                         <div class="space-y-2">
-                            <label class="text-sm font-medium text-gray-400">Access Token CAPI</label>
-                            <input type="password" name="access_token" required
-                                class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition"
+                            <label for="access_token" class="text-sm font-medium text-gray-400">Access Token CAPI</label>
+                            <input type="password" id="access_token" name="access_token" required
+                                class="w-full bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 text-white focus:border-luxury-gold outline-none transition focus-visible:ring-2 focus-visible:ring-luxury-gold"
                                 placeholder="EAABb...">
                         </div>
                     </div>
                 </div>
 
                 <button type="submit"
-                    class="w-full bg-luxury-gold hover:bg-luxury-gold/90 text-luxury-black font-bold py-4 rounded-lg shadow-lg shadow-luxury-gold/20 transition-all transform hover:scale-[1.02]">
+                    class="w-full bg-luxury-gold hover:bg-luxury-gold/90 text-luxury-black font-bold py-4 rounded-lg shadow-lg shadow-luxury-gold/20 transition-all transform hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-luxury-gold focus-visible:ring-offset-2 focus-visible:ring-offset-luxury-black">
                     Generar mi API Key de Acceso
                 </button>
 
@@ -78,8 +78,10 @@
                 <div class="bg-gray-900 p-4 rounded-lg border border-luxury-gold/30 relative group">
                     <code id="api-key-display" class="text-luxury-gold font-mono text-lg break-all"></code>
                     <button onclick="copyKey()"
-                        class="absolute right-2 top-2 text-gray-500 hover:text-white transition">
-                        <i class="fas fa-copy"></i>
+                        aria-label="Copiar API Key"
+                        title="Copiar API Key"
+                        class="absolute right-2 top-2 text-gray-500 hover:text-white transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-luxury-gold rounded p-1">
+                        <i class="fas fa-copy" aria-hidden="true"></i>
                     </button>
                 </div>
                 <div class="pt-8">
