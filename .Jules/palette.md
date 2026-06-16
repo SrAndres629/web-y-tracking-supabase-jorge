@@ -1,0 +1,3 @@
+## 2025-06-16 - Mejora de Accesibilidad en Botones de Iconos
+**Learning:** Muchos botones y enlaces que solo contienen iconos (como los enlaces sociales del footer o los botones del menú móvil) carecen de `aria-label` en el idioma de la aplicación (español) y no tienen estados visuales para la navegación por teclado (`focus-visible`).
+**Action:** Estandarizar la adición de `aria-label="[Acción en español]"` y las clases de Tailwind `focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-luxury-gold` en todos los componentes interactivos de iconos para garantizar que la experiencia sea accesible tanto para lectores de pantalla como para usuarios de teclado, manteniendo la coherencia visual de la marca.
