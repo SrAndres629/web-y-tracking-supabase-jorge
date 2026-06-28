@@ -1,0 +1,3 @@
+## 2025-06-28 - Icon-Only Controls Accessibility & Focus States
+**Learning:** Icon-only interactive elements (like social media links and modal close buttons) in the current component library frequently lack accessible labels and keyboard focus styling, which severely impacts screen reader users and keyboard navigation.
+**Action:** When auditing components, consistently ensure every icon-only `<a>` or `<button>` has a descriptive `aria-label` (in Spanish), sets `aria-hidden="true"` on the purely decorative child `<i>` or `<span>`, and applies standard focus ring utilities (`focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-luxury-gold`).
